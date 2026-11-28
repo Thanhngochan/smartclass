@@ -1,0 +1,13 @@
+{
+    "serverpulse.ai.optInShown": true,
+    "serverpulse.services": [
+        {
+            "name": "smartclass-web (nodejs)",
+            "type": "nodejs",
+            "port": 8000,
+            "healthCheckPath": "",
+            "enableHealthCheck": true,
+            "healthCheckInterval": 10000
+        }
+    ]
+}
